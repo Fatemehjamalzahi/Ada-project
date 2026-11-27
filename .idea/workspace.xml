@@ -4,16 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="913b00e0-05bb-4944-81c9-3f63cec8d24e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/ceo-back.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/projects/services.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tasks/services.py" afterDir="false" />
+    <list default="true" id="913b00e0-05bb-4944-81c9-3f63cec8d24e" name="Changes" comment="data base made">
+      <change afterPath="$PROJECT_DIR$/common/permissions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/services.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/intelligence/services.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/meetings/services.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/serializers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,12 +37,14 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/lenovo/Desktop/clone/clone/ceo-back",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -61,6 +61,30 @@
       <option name="presentableId" value="Default" />
       <updated>1788187639784</updated>
     </task>
+    <task id="LOCAL-00001" summary="data base made">
+      <option name="closed" value="true" />
+      <created>1788348903150</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1788348903150</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="data base made" />
+    <option name="LAST_COMMIT_MESSAGE" value="data base made" />
   </component>
 </project>
